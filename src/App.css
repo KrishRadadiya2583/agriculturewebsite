@@ -1,0 +1,62 @@
+/* General App Container */
+.app-container {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to bottom right, #f4fff4, #e9fbe9);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header Title */
+.header {
+  text-align: center;
+  padding: 20px;
+  background: #2d6a4f;
+  color: white;
+  box-shadow: 0px 3px 8px rgba(0,0,0,0.2);
+}
+
+.agrititle {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin: 0;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  background: #40916c;
+  padding: 12px 20px;
+  border-radius: 0 0 15px 15px;
+}
+
+.nav-link {
+  color: #fff;
+  text-decoration: none;
+  margin: 8px 15px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #fffa65;
+  transform: scale(1.1);
+}
+
+/* Page Content */
+.content {
+  flex: 1;
+  padding: 30px;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  background: #2d6a4f;
+  color: white;
+  padding: 15px;
+  font-size: 0.9rem;
+  border-top: 3px solid #95d5b2;
+}

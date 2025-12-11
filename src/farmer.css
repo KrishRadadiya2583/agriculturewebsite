@@ -1,0 +1,188 @@
+
+.knowledge-center {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 40px;
+  background: linear-gradient(to bottom right, #f0fff4, #e6f9e7);
+  color: #2d3e2f;
+  line-height: 1.6;
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+/* Fade In Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Main Title */
+.main-title {
+  text-align: center;
+  font-size: 3rem;
+  font-weight: bold;
+  color: #1c6b28;
+  margin-bottom: 15px;
+  text-shadow: 2px 2px 6px rgba(44, 87, 44, 0.2);
+  letter-spacing: 1px;
+}
+
+.main-subtitle {
+  text-align: center;
+  font-size: 1.3rem;
+  color: #3f5140;
+  margin-bottom: 50px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.8;
+}
+
+/* Info Grid */
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  margin-bottom: 60px;
+}
+
+.info-card {
+  background: linear-gradient(145deg, #ffffff, #f8fff9);
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.info-card::before {
+  content: "🌾";
+  position: absolute;
+  top: -15px;
+  right: -15px;
+  font-size: 3rem;
+  opacity: 0.15;
+}
+
+.info-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 12px 22px rgba(0, 0, 0, 0.2);
+}
+
+.info-card h3 {
+  color: #1d5f23;
+  margin-bottom: 12px;
+  font-size: 1.4rem;
+}
+
+.info-card p {
+  font-size: 0.95rem;
+  color: #4a5a4a;
+}
+
+/* Agriculture Container Sections */
+.agri-container {
+  margin: 60px auto;
+  max-width: 1100px;
+}
+
+.agri-section {
+  margin-bottom: 45px;
+  background: #ffffff;
+  padding: 30px;
+  border-left: 8px solid #2b6e2f;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+.agri-section-title {
+  font-size: 2rem;
+  margin-bottom: 18px;
+  color: #256327;
+  border-bottom: 2px dashed #c6e7c7;
+  padding-bottom: 8px;
+}
+
+.agri-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.agri-list li {
+  margin-bottom: 15px;
+  background: #f4faf4;
+  padding: 14px 18px;
+  border-radius: 12px;
+  transition: background 0.25s ease, transform 0.2s ease;
+  font-size: 0.97rem;
+}
+
+.agri-list li:hover {
+  background: #e0f5e0;
+  transform: translateX(6px);
+}
+
+.agri-list strong {
+  color: #2b6e2f;
+  font-weight: 600;
+}
+
+/* Motivational Quote Section */
+.quote-section {
+  margin: 60px auto;
+  text-align: center;
+  max-width: 850px;
+  background: linear-gradient(135deg, #e6f9ea, #ffffff);
+  padding: 25px;
+  border-radius: 18px;
+  font-style: italic;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 1.4s ease-in-out;
+}
+
+.quote-section h3 {
+  font-size: 1.4rem;
+  color: #256327;
+  line-height: 1.8;
+}
+
+/* Buttons (if needed later) */
+.btn-agri {
+  display: inline-block;
+  background: linear-gradient(to right, #2b6e2f, #46a049);
+  color: #fff;
+  padding: 12px 22px;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn-agri:hover {
+  background: linear-gradient(to right, #256327, #3a913c);
+  transform: scale(1.05);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .main-title {
+    font-size: 2.2rem;
+  }
+
+  .main-subtitle {
+    font-size: 1rem;
+  }
+
+  .agri-section-title {
+    font-size: 1.5rem;
+  }
+
+  .info-card {
+    padding: 20px;
+  }
+
+  .quote-section h3 {
+    font-size: 1.1rem;
+  }
+}

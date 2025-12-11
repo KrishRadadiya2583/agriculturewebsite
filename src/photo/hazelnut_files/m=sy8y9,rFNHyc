@@ -1,0 +1,15 @@
+this._s=this._s||{};(function(_){var window=this;
+try{
+_.wrB=_.w("rFNHyc",[_.bh,_.Bo,_.Vk,_.Lq]);
+}catch(e){_._DumpException(e)}
+try{
+_.r("rFNHyc");
+var GJB=new _.Ro(158520),HJB=function(a,b){return _.BJB(b,a.MIc,a.state)},IJB=function(a,b){a=_.K(_.O(),'<div class="'+_.H("ghcDPe")+'"><div class="'+_.H("hHbytd")+'">');b=_.K(_.L(_.K(_.O(),'<div class="'+_.H("u0wZ6e")+'">'),_.t2j(b,24)),"</div>");b=_.K(_.L(a,b),'</div><div class="'+_.H("ZcIEF")+'">');a="You might also want to review what's being saved by this browser.\u00a0<span jsaction=\"click:"+(_.H("Gsg9zb")+'" data-ved=""'+_.ug("Dnz1jb",[],"data-ved")+_.tg(new _.G(GJB),!1)+'><a class="')+(_.H("wYHwUe")+
+'" href="https://support.google.com/accounts/answer/465#other-places&zippy=a%2Cdelete-browser-activity" target="_blank">Learn how</a></span>');_.L(b,a);_.K(b,"</div></div>");return b},JJB=function(a){return _.en(()=>{const b=_.DC(new _.BC,_.CC(a));_.Nf(document,"ZUAQIc",{Rs:b})})},KJB=function(a,b){const c=a.Ha("itaskb");c.empty();const d=a.Xd.Lf(()=>a.Oc.Ld(HJB,{state:b,MIc:a.MIc}),{kf:_.Gg(c.el(),3)});c.append(d)},LJB=function(a){const b=a.Ha("MV7cDd"),c=a.Xd.Lf(()=>a.Oc.Ld(IJB),{kf:_.Gg(b.el(),
+3)});b.append(c);a.Aa=!0},MJB=function(a,b){const c=a.Ha("rQmgr").el();c&&a.Vb.logEvent({De:_.Eg(c,b)})},NJB=function(a,b){a.state=b;KJB(a,b);a.Aa||b===1||LJB(a);MJB(a,1)},PJB=async function(a){NJB(a,4);try{await OJB(a),NJB(a,5)}catch(b){NJB(a,6)}},OJB=async function(a){const b=_.bWs();await a.Qd.Ic(_.dWs.getInstance(b))},QJB=class extends _.lg{static Ta(){return{Lc:{Oc:_.zp},service:{Ke:_.fr,Hc:_.Kt,Ae:_.Pt}}}constructor(a){super(a.Oa);this.state=1;this.Aa=!1;this.Ba=JJB(158818);this.Ea=JJB(158520);
+this.Oc=a.Lc.Oc;this.Qd=a.service.Ke;this.Vb=a.service.Hc;this.Xd=a.service.Ae;this.MIc=this.getData("kulima").kc(!1);this.logger=null}getState(){return this.state}Da(a){this.Vb.logEvent({De:_.Eg(a.rb.el(),3)});this.Ea()}Ca(){MJB(this,3);var a=this.getState();switch(a){case 1:case 5:case 3:case 6:NJB(this,2);this.Ba();a=this.getData("lqdct").Mb()?5E3:3E3;this.oa=setTimeout(()=>{PJB(this);this.oa=void 0},a);break;case 2:clearTimeout(this.oa);this.oa=void 0;NJB(this,3);break;case 4:break;case 0:break;
+default:_.Va(a,"Unhandled enum case")}}};QJB.prototype.$wa$vuShse=function(){return this.Ca};QJB.prototype.$wa$Gsg9zb=function(){return this.Da};QJB.prototype.$wa$XiN8De=function(){return this.getState};_.P(_.wrB,QJB);
+_.u();
+}catch(e){_._DumpException(e)}
+})(this._s);
+// Google Inc.

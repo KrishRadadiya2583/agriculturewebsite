@@ -1,0 +1,128 @@
+.about-page {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+.about-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+.about-header h1 {
+  font-size: 2.5rem;
+  color: #228B22;
+}
+.about-header p {
+  font-size: 1.2rem;
+  color: #555;
+}
+
+.feature-card {
+  background: #f9f9f9;
+  padding: 20px;
+  margin: 20px auto;
+  border-radius: 15px;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+  max-width: 900px;
+}
+
+.card-grid {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin: 30px 0;
+}
+.card {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+  padding: 20px;
+  text-align: center;
+  flex: 1;
+  transition: transform 0.3s;
+}
+.card:hover {
+  transform: scale(1.05);
+}
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  height: 180px;
+  object-fit: cover;
+}
+
+.offer-grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 20px;
+}
+.offer-card {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0px 3px 8px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+.offer-card:hover {
+  transform: translateY(-5px);
+  background: #f0fff0;
+}
+.offer-card img {
+  width: 100%;
+  border-radius: 10px;
+  height: 150px;
+  object-fit: cover;
+}
+
+.why-list {
+  list-style: none;
+  padding: 0;
+}
+.why-list li {
+  padding: 8px 0;
+  font-size: 1.1rem;
+}
+
+.impact-grid {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin: 40px 0;
+}
+.impact-card {
+  background: #228B22;
+  color: white;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  flex: 1;
+  transition: 0.3s;
+}
+.impact-card:hover {
+  background: #006400;
+  transform: scale(1.05);
+}
+.impact-card h2 {
+  font-size: 2rem;
+  margin: 0;
+}
+
+.cta {
+  text-align: center;
+  margin-top: 40px;
+}
+.cta-btn {
+  background: #228B22;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+  margin-top: 10px;
+  font-size: 1rem;
+}
+.cta-btn:hover {
+  background: #006400;
+}

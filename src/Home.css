@@ -1,0 +1,200 @@
+/* General Styling */
+.home {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to bottom right, #f0fff4, #e1f7e7);
+  color: #2d3e2f;
+  line-height: 1.7;
+  padding: 20px;
+  overflow-x: hidden;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 70px 20px;
+  background: linear-gradient(rgba(223, 255, 224, 0.95), rgba(223, 255, 224, 0.95)),
+              url("https://www.transparenttextures.com/patterns/grass.png");
+  background-size: cover;
+  border-radius: 20px;
+  box-shadow: 0px 6px 18px rgba(0,0,0,0.1);
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+.hero h1 {
+  font-size: 3.2rem;
+  color: #145a32;
+  margin-bottom: 15px;
+  text-shadow: 2px 2px 4px rgba(20, 90, 50, 0.2);
+}
+
+.hero-subtitle {
+  font-size: 1.3rem;
+  font-style: italic;
+  color: #2e7045;
+  margin-bottom: 25px;
+}
+
+.quotes {
+  list-style: none;
+  padding: 0;
+  margin-top: 15px;
+}
+
+.quotes li {
+  margin: 12px 0;
+  font-size: 1.05rem;
+  color: #2d4d36;
+  transition: transform 0.3s, color 0.3s;
+}
+
+.quotes li:hover {
+  color: #145a32;
+  transform: translateX(8px);
+}
+
+/* Section Title */
+.section-title {
+  text-align: center;
+  font-size: 2.2rem;
+  margin: 50px 0 25px;
+  color: #145a32;
+  border-bottom: 3px solid #56a36c;
+  display: inline-block;
+  padding-bottom: 8px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* Agriculture List */
+.agriculture-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(260px,1fr));
+  gap: 25px;
+  padding: 25px;
+}
+
+.agriculture-item {
+  background: linear-gradient(to bottom, #ffffff, #f6fff9);
+  border-radius: 18px;
+  padding: 25px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.08);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.agriculture-item:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.15);
+  background: #f0fff4;
+}
+
+/* Importance Section */
+.importance-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 18px;
+  padding: 25px;
+}
+
+.card {
+  background: linear-gradient(to bottom, #ffffff, #f8fff8);
+  padding: 20px 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+  font-weight: 500;
+  color: #2e5c3c;
+  transition: transform 0.3s ease, background 0.3s;
+}
+
+.card:hover {
+  background: #e3ffe7;
+  transform: scale(1.05);
+}
+
+/* Techniques Section */
+.tech-list {
+  list-style: none;
+  padding: 0 40px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.tech-list li {
+  margin: 14px 0;
+  font-size: 1.15rem;
+  color: #1f3d27;
+  position: relative;
+  padding-left: 25px;
+}
+
+.tech-list li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: #2d7a46;
+  font-weight: bold;
+}
+
+/* CTA Section */
+.cta {
+  text-align: center;
+  margin: 60px 0;
+  padding: 40px;
+  background: linear-gradient(135deg, #a8e6a1, #d2f8d2);
+  border-radius: 25px;
+  box-shadow: 0px 6px 15px rgba(0,0,0,0.1);
+  animation: fadeInUp 1.5s ease-in-out;
+}
+
+.cta h2 {
+  font-size: 2rem;
+  color: #145a32;
+}
+
+.cta p {
+  font-size: 1.1rem;
+  margin: 10px 0 20px;
+}
+
+.cta-btn {
+  background: linear-gradient(to right, #26734d, #145a32);
+  color: white;
+  font-size: 1.15rem;
+  padding: 14px 30px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.cta-btn:hover {
+  background: linear-gradient(to right, #145a32, #0e4023);
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+  .section-title {
+    font-size: 1.7rem;
+  }
+  .tech-list {
+    padding: 0 20px;
+  }
+}
